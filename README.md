@@ -14,7 +14,7 @@ A secure, configurable password generator written in Rust with both CLI and inte
 ## Installation
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/J-716/rust-password-generator.git
 cd rust-password-generator
 cargo build --release
 ```
